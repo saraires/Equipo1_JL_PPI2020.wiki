@@ -1,5 +1,4 @@
 # Proyecto BiciPoint
-***
 ## Diagrama de espina de pescado
 ![Diagrama de espina de pescado](https://www.canva.com/design/DAD--54oT4I/laOdXniz39fd-kBRABH7hg/view?utm_content=DAD--54oT4I&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 
