@@ -1,6 +1,6 @@
 # Proyecto BiciPoint
 ## Diagrama de espina de pescado
-!![Diagrama de espina de pescado](https://www.canva.com/design/DAD--54oT4I/laOdXniz39fd-kBRABH7hg/view?utm_content=DAD--54oT4I&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)[Diagrama de espina de pescado](https://www.canva.com/design/DAD--54oT4I/laOdXniz39fd-kBRABH7hg/view?utm_content=DAD--54oT4I&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+![Diagrama de espina de pescado](https://www.canva.com/design/DAD--54oT4I/laOdXniz39fd-kBRABH7hg/view?utm_content=DAD--54oT4I&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 
 ## Declaración de la situación problema
 La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un 1,7% causando así muchos cambios climáticos y contaminación. Los campos que más se prestan para producción acelerada de este son el de las industrias y medios de transporte. Sin haber muchos métodos eficientes para concientizar a la gente sobre este tema, algunas personas se ven en la necesidad de encontrar nuevas maneras de crear estrategias que las personas puedan seguir para ser más amigables con el medio ambiente y reducir los riesgos de contraer enfermedades respiratorias.
