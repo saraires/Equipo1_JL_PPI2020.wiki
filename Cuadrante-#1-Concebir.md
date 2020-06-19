@@ -13,10 +13,12 @@ La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un
 
 ![Descripcion de grupo de desarrollo](https://user-images.githubusercontent.com/66284121/85143529-770fd000-b20f-11ea-918c-331b1417d6bb.jpg)
 ![Descripcion de hackers](https://user-images.githubusercontent.com/66284121/85143530-77a86680-b20f-11ea-8026-564582b9c321.jpg)
+---
 ![Descripcion de la institución](https://user-images.githubusercontent.com/66284121/85143536-79722a00-b20f-11ea-88a4-8b31d29c9ca5.jpg)
 ---
 ![Descripcion de Biko](https://user-images.githubusercontent.com/66284121/85143522-76773980-b20f-11ea-996d-ae41005a1b53.jpg)
 ![Descripcion de transporte](https://user-images.githubusercontent.com/66284121/85145171-ce16a480-b211-11ea-9d41-156ca159ba97.jpg)
+---
 ![Descripcion de poli](https://user-images.githubusercontent.com/66284121/85143543-7c6d1a80-b20f-11ea-9d88-29a5a8338647.jpg)
 ---
 
