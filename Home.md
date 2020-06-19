@@ -1,4 +1,7 @@
+![Escudo Javi](https://user-images.githubusercontent.com/66284121/85158673-28b7fc80-b222-11ea-97f6-e641e8f180b4.jpg)
+---
 # Institución Educativa Javiera Londoño
+
 ---
 ## **Proyecto BiciPoint**
 ### **Autores:**
