@@ -27,7 +27,8 @@ Es un proyecto que va dirigido a aquellas personas interesadas en ayudar y promo
 
 ## Tablero de visión del producto
 
-![Tablero de visión del producto](https://user-images.githubusercontent.com/66284121/85152927-34ec8b80-b21b-11ea-968c-2a7c1fdf7e64.jpg)
+![Tablero de visión](https://user-images.githubusercontent.com/66284121/85163945-391fa580-b229-11ea-810e-c7a811c92a36.png)
+
 ---
 
 ### Bibliografía
