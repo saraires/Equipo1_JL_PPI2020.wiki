@@ -10,3 +10,5 @@
     <td>Celda 6</td>
   </tr>
 </table>
+
+<iframe width="640" height="360" src="https://miro.com/app/embed/o9J_kq4r6p0=/?" frameborder="0" scrolling="no" allowfullscreen></iframe>
