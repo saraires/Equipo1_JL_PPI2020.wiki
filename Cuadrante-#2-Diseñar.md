@@ -403,7 +403,7 @@
 
 ## Historias de usuario y criterios de aceptación
 
-![Post-it](https://user-images.githubusercontent.com/66284121/85193182-da3f4800-b28b-11ea-84a3-f66e6dc08161.jpg)
+![Post-it (1)](https://user-images.githubusercontent.com/66284121/85193456-46bb4680-b28e-11ea-99ff-bf2128e859b7.jpg)
 
 ---
 
