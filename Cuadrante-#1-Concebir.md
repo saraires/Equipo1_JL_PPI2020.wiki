@@ -347,7 +347,7 @@ La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un
 ---
 
 ## Visión del producto
-Es un proyecto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio ambiente, a través del uso de medios de transporte limpios con la finalidad de disminuir las exageradas emisiones de carbono. BiciPoint es una aplicación móvil que te da una determinada cantidad de puntos por los km que recorras, ya sea mientras usas una bicicleta o caminas, y los cuales se podrán canjear por premios como pasajes de metro, descuentos en entradas de cine, entre otros contando con el apoyo de diversas entidades. A diferencia de su principal competidor Biko, nuestro producto tendrá un mejor manejo de puntos y administración de datos.
+Es un producto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio ambiente, a través del uso de medios de transporte limpios con la finalidad de disminuir las exageradas emisiones de carbono. BiciPoint es una aplicación móvil que te da una determinada cantidad de puntos por los km que recorras, ya sea mientras usas una bicicleta o caminas, y los cuales se podrán canjear por premios como pasajes de metro, descuentos en entradas de cine, entre otros contando con el apoyo de diversas entidades. A diferencia de su principal competidor Biko, nuestro producto tendrá un mejor manejo de puntos y administración de datos.
 
 ## Tablero de visión del producto
 
@@ -356,7 +356,7 @@ Es un proyecto que va dirigido a aquellas personas interesadas en ayudar y promo
             <TH COLSPAN="4">Tablero de visión del producto</TH>
         <tr>
             <td COLSPAN="4"><b>Visión:</b>
-                Es un proyecto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio
+                Es un producto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio
                 ambiente, a través del uso de medios de transporte limpios con la finalidad de disminuir las exageradas
                 emisiones de carbono. BiciPoint es una aplicación móvil que te da una determinada cantidad de puntos por
                 los km que recorras, ya sea mientras usas una bicicleta o caminas, y los cuales se podrán canjear por
