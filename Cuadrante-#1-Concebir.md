@@ -127,7 +127,7 @@ La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un
             <td>Sistema de transporte masivo</td>
         </tr>
         <tr>
-            <td>Función</td>
+            <td><b>Función</b></td>
             <td>Entidades de transporte</td>
         </tr>
         <tr>
@@ -351,8 +351,87 @@ Es un proyecto que va dirigido a aquellas personas interesadas en ayudar y promo
 
 ## Tablero de visión del producto
 
-![Tablero de visión](https://user-images.githubusercontent.com/66284121/85165053-d9c29500-b22a-11ea-9d62-049c434d4c80.png)
-
+<table>
+        <tr>
+            <TH COLSPAN="4">Tablero de visión del producto</TH>
+        <tr>
+            <TH COLSPAN="4">Visión:
+                Es un proyecto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio
+                ambiente, a través del uso de medios de transporte limpios con la finalidad de disminuir las exageradas
+                emisiones de carbono. BiciPoint es una aplicación móvil que te da una determinada cantidad de puntos por
+                los km que recorras, ya sea mientras usas una bicicleta o caminas, y los cuales se podrán canjear por
+                premios como pasajes de metro, descuentos en entradas de cine, entre otros contando con el apoyo de
+                diversas entidades. A diferencia de su principal competidor Biko, nuestro producto tendrá un mejor
+                manejo de puntos y administración de datos.</TH></tr>
+        <tr>
+            <td><b>Interesados</b></td>
+            <td><b>Necesidades</b></td>
+            <td><b>Características del producto</b></td>
+            <td><b>Beneficios</b></td>
+        </tr>
+        <tr>
+            <td><b>Ciudadanos:</b>
+                Usuarios que van a hacer uso de la app.</td>
+            <td>Disminuir la acumulación
+                de CO2 en la atmosfera que causa contaminación y maximizando el cambio climático.</td>
+            <td>Al ingresar a la app se tendrá
+                que registrar para que su progreso dentro del app quede guardado dentro de una base de datos.</td>
+            <td>Una mejor calidad al aire,
+                así evitando que las personas desarrollen problemas respiratorios.</td>
+        </tr>
+        <tr>
+            <td><b>Grupo de desarrollo:</b>
+                Grupo de estudiantes que le interesa llevar a cabo la idea que propusieron a desarrollar.</td>
+            <td>Minimizar el uso de vehículos
+                que contaminan el aire, remplazándolos por bicicletas.</td>
+            <td>Dentro de la app se
+                propondrán unos objetivos o retos que el usuario puede realizar, al realizarlos recibirá un premio.</td>
+            <td>Aumentar el interés de montar en bicicleta en las personas.</td>
+        </tr>
+        <tr>
+            <td><b>Sistemas de transporte masivo:</b>
+                Interesado en hacer un convenio de servicios con nuestra app.</td>
+            <td>Mejorar el sistema de transporte público y masivo en la ciudad.</td>
+            <td>Visualización del mapa de ciclo rutas y puestos disponibles.</td>
+            <td>Ofrecer una disponibilidad inmediata al usuario de bicicletas publicas</td>
+        </tr>
+        <tr>
+            <td><b>Hackers:</b>
+                Persona o grupo de persona que pretenden atacar la aplicación.</td>
+            <td>Hacer que las personas utilicen con más frecuencia las bicicletas, dándoles bonificaciones por metas
+                propuestas.</td>
+            <td>Los convenios que se obtengan con otros medios de transporte como el metro, servirán para premiar o dar
+                beneficios a nuestros usuarios.</td>
+            <td>Dar un aplicativo para aquellas personas que se movilizan por la ciudad en bicicleta, para que se les
+                haga más fácil y divertido.</td>
+        </tr>
+        <tr>
+            <td><b>Biko(Competencia):</b>
+                Aplicativo que tenemos como competencia.</td>
+            <td>Hacer que las personas se concienticen de que deben cuidar el planeta.</td>
+            <td>La App le permitirá establecer una travesía o ruta que desee hacer dentro del valle de aburra,
+                mostrándole una ruta y un tiempo de llegada aproximado </td>
+            <td>Motivar a las personas que montan en bicicleta a que lo hagan por una bonificación.</td>
+        </tr>
+        <tr>
+            <td><b>I.E Javiera Londoño:</b>
+                Institución interesada en brindar una formación en el desarrollo de software por medio de Politécnico
+                JIC.</td>
+            <td>Conocer lugares turísticos, recreativos y deportivos.</td>
+            <td>Para asegurarnos de que estén utilizando la app en una cicla con un medio de transporte limpio, la app
+                contara con herramientas para medir la velocidad y locación GPS.</td>
+            <td>Aportar a la reducción de contaminación por carbono</td>
+        </tr>
+        <tr>
+            <td><b>Politécnico Jaime Isaza Cadavid:</b>
+                Institución interesada en formarnos para poder desarrollar la app haciendo acompañamiento durante el
+                proceso.</td>
+            <td>Crear espacios sociables, estableciendo un sentido de pertenencia al lugar de apego a la comunidad.</td>
+            <td>Para las personas que no tengan bicicleta y recurran a "EnCicla” también se les mostrara las estaciones,
+                para que recurran a este servicio desde la app.</td>
+            <td>Disminuir el tráfico en la ciudad </td>
+        </tr>
+    </table>
 
 ---
 
