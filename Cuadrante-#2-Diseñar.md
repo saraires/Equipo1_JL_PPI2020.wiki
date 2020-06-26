@@ -403,37 +403,16 @@
 
 ## Historias de usuario
 
-![HU1](https://user-images.githubusercontent.com/66284121/85900727-e95f5200-b7c5-11ea-8ea1-6676d79332cb.jpg)
+![HU1](https://user-images.githubusercontent.com/66284121/85901362-50313b00-b7c7-11ea-939b-c6feed0c0131.jpg)
 
 ---
 
 ## Criterios de aceptación 
-<table>
-<tr>
- <TH COLSPAN="2">Historia de usuario 1</TH>
-</tr>
-<tr>
-<TH ROWSPAN="2"></TH>
 
-
-Historia de usuario 1|cabecera b
--- | --
-
-![HU1 (2)](https://user-images.githubusercontent.com/66284121/85900034-b8325200-b7c4-11ea-9791-2d661f6093e0.jpg) | * Comprobar que el usuario esté registrado
-* Verificar que si hayan empresas asociadas
-* Verificar que si hayan premios
-
-
-
-<td>
+1.
 * Comprobar que el usuario esté registrado
 * Verificar que si hayan empresas asociadas
 * Verificar que si hayan premios
-</td>
-</tr>
-
-</table>
-1.
 
 
 2.
