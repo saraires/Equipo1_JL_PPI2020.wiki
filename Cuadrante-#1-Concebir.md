@@ -3,7 +3,8 @@
 ![Altas emisiones de co2 diagrama](https://user-images.githubusercontent.com/66284121/85140825-72491d00-b20b-11ea-8ea9-178bf3b953e5.jpg)
 
 # Declaración de la situación problema
-<div style="text-align: right">La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un 1,7% causando así muchos cambios climáticos y contaminación. Los campos que más se prestan para producción acelerada de este son el de las industrias y medios de transporte. Sin haber muchos métodos eficientes para concientizar a la gente sobre este tema, algunas personas se ven en la necesidad de encontrar nuevas maneras de crear estrategias que las personas puedan seguir para ser más amigables con el medio ambiente y reducir los riesgos de contraer enfermedades respiratorias.</div>
+<div style="text-align: justify">La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un 1,7% causando así muchos cambios climáticos y contaminación. Los campos que más se prestan para producción acelerada de este son el de las industrias y medios de transporte. Sin haber muchos métodos eficientes para concientizar a la gente sobre este tema, algunas personas se ven en la necesidad de encontrar nuevas maneras de crear estrategias que las personas puedan seguir para ser más amigables con el medio ambiente y reducir los riesgos de contraer enfermedades respiratorias.</div>
+
 > (N.N, “Emisiones de CO2 aceleraron su crecimiento en 2018 ”26/03/2019)
 
 # Identificación de los interesados
