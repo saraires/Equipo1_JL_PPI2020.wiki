@@ -403,7 +403,7 @@
 
 ## Historias de usuario
 
-![Post-it (1)](https://user-images.githubusercontent.com/66284121/85193456-46bb4680-b28e-11ea-99ff-bf2128e859b7.jpg)
+![HU1](https://user-images.githubusercontent.com/66284121/85900727-e95f5200-b7c5-11ea-8ea1-6676d79332cb.jpg)
 
 ---
 
