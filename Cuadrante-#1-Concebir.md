@@ -408,7 +408,7 @@ Es un producto que va dirigido a aquellas personas interesadas en ayudar y promo
         <tr>
             <td><b>Biko(Competencia):</b>
                 Aplicativo que tenemos como competencia.</td>
-            <td>Hacer que las personas se concienticen de que deben cuidar el planeta.</td>
+            <td>Concientizar a las personas en el cuidado responsable y comprometido del planeta.</td>
             <td>La App le permitirá establecer una travesía o ruta que desee hacer dentro del valle de aburra,
                 mostrándole una ruta y un tiempo de llegada aproximado </td>
             <td>Motivar a las personas que montan en bicicleta a que lo hagan por una bonificación.</td>
