@@ -419,7 +419,7 @@
 Historia de usuario 1|cabecera b
 -- | --
 
-![HU1 (1)](https://user-images.githubusercontent.com/66284121/85898285-9e434000-b7c1-11ea-883a-0f1e07b68ce0.jpg) | * Comprobar que el usuario esté registrado
+![HU1 (2)](https://user-images.githubusercontent.com/66284121/85900034-b8325200-b7c4-11ea-9791-2d661f6093e0.jpg) | * Comprobar que el usuario esté registrado
 * Verificar que si hayan empresas asociadas
 * Verificar que si hayan premios
 
