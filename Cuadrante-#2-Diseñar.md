@@ -401,16 +401,40 @@
 
 ---
 
-## Historias de usuario y criterios de aceptación
+## Historias de usuario
 
 ![Post-it (1)](https://user-images.githubusercontent.com/66284121/85193456-46bb4680-b28e-11ea-99ff-bf2128e859b7.jpg)
 
 ---
 
-1.
+## Criterios de aceptación 
+<table>
+<tr>
+ <TH COLSPAN="2">Historia de usuario 1</TH>
+</tr>
+<tr>
+<TH ROWSPAN="2"></TH>
+
+
+Historia de usuario 1|cabecera b
+-- | --
+
+![HU1 (1)](https://user-images.githubusercontent.com/66284121/85898285-9e434000-b7c1-11ea-883a-0f1e07b68ce0.jpg) | * Comprobar que el usuario esté registrado
+* Verificar que si hayan empresas asociadas
+* Verificar que si hayan premios
+
+
+
+<td>
 * Comprobar que el usuario esté registrado
 * Verificar que si hayan empresas asociadas
 * Verificar que si hayan premios
+</td>
+</tr>
+
+</table>
+1.
+
 
 2.
 * Comprobar que exista un apartado de mapa
