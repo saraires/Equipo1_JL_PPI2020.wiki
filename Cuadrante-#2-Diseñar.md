@@ -417,6 +417,56 @@
     <tr><td>- Verificar que si hayan premios</td> </tr>
  </table></div>
 
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916283-efc8ea80-b814-11ea-8a44-cf2b51a742e7.png)</td>
+        <td><h3>Criterios de aceptación HU2</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
+    <tr><td>- Verificar que las estaciones estén registradas en el sistema</td> </tr>
+    <tr><td>- Verificar cual es la estación más cercana</td> </tr>
+ </table></div>
+
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
+        <td><h3>Criterios de aceptación HU1</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
+    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
+    <tr><td>- Verificar que si hayan premios</td> </tr>
+ </table></div>
+
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
+        <td><h3>Criterios de aceptación HU1</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
+    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
+    <tr><td>- Verificar que si hayan premios</td> </tr>
+ </table></div>
+
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
+        <td><h3>Criterios de aceptación HU1</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
+    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
+    <tr><td>- Verificar que si hayan premios</td> </tr>
+ </table></div>
+
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
+        <td><h3>Criterios de aceptación HU1</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
+    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
+    <tr><td>- Verificar que si hayan premios</td> </tr>
+ </table></div>
+
 
 ![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)
 
@@ -435,9 +485,7 @@
 
 
 2.
-* Comprobar que exista un apartado de mapa
-* Verificar que las estaciones estén registradas en el sistema
-* Verificar cual es la estación más cercana
+
 
 3.
 * Verificar que exista un apartado de kilómetros
