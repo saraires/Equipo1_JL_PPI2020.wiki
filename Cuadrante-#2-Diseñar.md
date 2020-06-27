@@ -473,7 +473,7 @@
 ## Mapa de historias de usuario
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85934026-1afa1b00-b8a3-11ea-8a85-d389c811f0c1.jpg)</td>
+    <tr><td rowspan="4">![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85934071-98259000-b8a3-11ea-9f49-03881a9d8132.png)</td>
     </tr>
 
  </table></div>
