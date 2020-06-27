@@ -412,7 +412,7 @@
 ---
 
  <img style="float:right><div><table>
-    <tr><td rowspan="4">![HU-021](https://user-images.githubusercontent.com/66284121/85916420-4256d680-b816-11ea-90dc-8b7ee8fb42df.png)</td>
+    <tr><td rowspan="4">![HU-021](https://user-images.githubusercontent.com/66284121/85916726-1be66a80-b819-11ea-90b1-1346325e9cdf.png)</td>
         <td><h3>Criterios de aceptación HU2</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
@@ -424,7 +424,7 @@
 
 <img style="float: right><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-031](https://user-images.githubusercontent.com/66284121/85916421-42ef6d00-b816-11ea-9b91-8f596c0affb6.png)</td>
+    <tr><td rowspan="4">![HU-031](https://user-images.githubusercontent.com/66284121/85916728-1c7f0100-b819-11ea-9c36-8217b7c742b9.png)</td>
         <td><h3>Criterios de aceptación HU3</h3></td> 
     </tr>
     <tr><td>- Verificar que exista un apartado de kilómetros</td> </tr>
@@ -435,7 +435,7 @@
 
 <img style="float: right><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-041](https://user-images.githubusercontent.com/66284121/85916422-43880380-b816-11ea-87fc-4447462d28a1.png)</td>
+    <tr><td rowspan="4">![HU-041](https://user-images.githubusercontent.com/66284121/85916723-1a1ca700-b819-11ea-9758-2a81a293514b.png)</td>
         <td><h3>Criterios de aceptación HU4</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
@@ -447,7 +447,7 @@
 
 <img style="float: right><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916416-4125a980-b816-11ea-8bcd-192335374fa2.png)</td>
+    <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916724-1ab53d80-b819-11ea-90c0-a76b442ecf96.png)</td>
         <td><h3>Criterios de aceptación HU5</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de información general de la app</td> </tr>
@@ -458,7 +458,7 @@
 
 <img style="float: right><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-061](https://user-images.githubusercontent.com/66284121/85916417-41be4000-b816-11ea-9098-fc2ec47de66e.png)</td>
+    <tr><td rowspan="4">![HU-061](https://user-images.githubusercontent.com/66284121/85916725-1be66a80-b819-11ea-97a7-2c6d260f6c14.png)</td>
         <td><h3>Criterios de aceptación HU6</h3></td> 
     </tr>
     <tr><td>- Verificar que si exista un convenio</td> </tr>
