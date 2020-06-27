@@ -409,7 +409,7 @@
 
 <img style="float: right><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-01](https://user-images.githubusercontent.com/66284121/85915059-de2e1580-b809-11ea-89c8-f20f18bbf87b.png)</td>
+    <tr><td rowspan="4">![HU-01](https://user-images.githubusercontent.com/66284121/85915098-4c72d800-b80a-11ea-9b33-e8dad72dd4dd.png)</td>
         <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
     <tr><td>- Comprobar que el usuario este registrado</td> </tr>
