@@ -401,15 +401,7 @@
 
 ---
 
-## Historias de usuario
-
-
-
-### Criterios de aceptación HU1
-
-<img style="float: right><div><table>
-    <tr></tr>
-    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
+ <img style="float: right;><div><table><tr><td rowspan="4">![HU-011](https://user-images.githubusercontent.com/66284121/85916419-4256d680-b816-11ea-9707-b695b2e7f80b.png)</td>
         <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
     <tr><td>- Comprobar que el usuario este registrado</td> </tr>
@@ -417,9 +409,10 @@
     <tr><td>- Verificar que si hayan premios</td> </tr>
  </table></div>
 
-<img style="float: right><div><table>
-    <tr></tr>
-    <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916283-efc8ea80-b814-11ea-8a44-cf2b51a742e7.png)</td>
+---
+
+ <img style="float:right><div><table>
+    <tr><td rowspan="4">![HU-021](https://user-images.githubusercontent.com/66284121/85916420-4256d680-b816-11ea-90dc-8b7ee8fb42df.png)</td>
         <td><h3>Criterios de aceptación HU2</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
@@ -427,83 +420,53 @@
     <tr><td>- Verificar cual es la estación más cercana</td> </tr>
  </table></div>
 
-<img style="float: right><div><table>
-    <tr></tr>
-    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
-        <td><h3>Criterios de aceptación HU1</h3></td> 
-    </tr>
-    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
-    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
-    <tr><td>- Verificar que si hayan premios</td> </tr>
- </table></div>
-
-<img style="float: right><div><table>
-    <tr></tr>
-    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
-        <td><h3>Criterios de aceptación HU1</h3></td> 
-    </tr>
-    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
-    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
-    <tr><td>- Verificar que si hayan premios</td> </tr>
- </table></div>
-
-<img style="float: right><div><table>
-    <tr></tr>
-    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
-        <td><h3>Criterios de aceptación HU1</h3></td> 
-    </tr>
-    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
-    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
-    <tr><td>- Verificar que si hayan premios</td> </tr>
- </table></div>
-
-<img style="float: right><div><table>
-    <tr></tr>
-    <tr><td rowspan="4">![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)</td>
-        <td><h3>Criterios de aceptación HU1</h3></td> 
-    </tr>
-    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
-    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
-    <tr><td>- Verificar que si hayan premios</td> </tr>
- </table></div>
-
-
-![HU11](https://user-images.githubusercontent.com/66284121/85915270-a4f6a500-b80b-11ea-9675-ab416af84d3a.png)
-
-![HU11](https://user-images.githubusercontent.com/66284121/85915188-0407ea00-b80b-11ea-9ac0-0eae70ee3310.png)
 ---
 
-## Criterios de aceptación 
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU-031](https://user-images.githubusercontent.com/66284121/85916421-42ef6d00-b816-11ea-9b91-8f596c0affb6.png)</td>
+        <td><h3>Criterios de aceptación HU3</h3></td> 
+    </tr>
+    <tr><td>- Verificar que exista un apartado de kilómetros</td> </tr>
+    <tr><td>- Verificar que sí se hayan contabilizado los Km</td> </tr>
+ </table></div>
 
+---
 
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU-041](https://user-images.githubusercontent.com/66284121/85916422-43880380-b816-11ea-87fc-4447462d28a1.png)</td>
+        <td><h3>Criterios de aceptación HU4</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
+    <tr><td>- Verificar que el destino existe</td> </tr>
+    <tr><td>- Verificar que si se muestren las rutas correctamente</td> </tr>
+ </table></div>
 
+---
 
-1.
-* Comprobar que el usuario esté registrado
-* Verificar que si hayan empresas asociadas
-* Verificar que si hayan premios
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916416-4125a980-b816-11ea-8bcd-192335374fa2.png)</td>
+        <td><h3>Criterios de aceptación HU5</h3></td> 
+    </tr>
+    <tr><td>- Comprobar que exista un apartado de información general de la app</td> </tr>
+    <tr><td>- Comprobar que la información solicitada esté en ese apartado</td> </tr>
+ </table></div>
+ 
+---
 
+<img style="float: right><div><table>
+    <tr></tr>
+    <tr><td rowspan="4">![HU-061](https://user-images.githubusercontent.com/66284121/85916417-41be4000-b816-11ea-9098-fc2ec47de66e.png)</td>
+        <td><h3>Criterios de aceptación HU6</h3></td> 
+    </tr>
+    <tr><td>- Verificar que si exista un convenio</td> </tr>
+    <tr><td>- Verificar que sí se hayan reclamado beneficios</td> </tr>
+    <tr><td>- Verificar plazos de convenio</td> </tr>
+ </table></div>
 
-2.
-
-
-3.
-* Verificar que exista un apartado de kilómetros
-* Verificar que sí se hayan contabilizado los km
-
-4.
-* Comprobar que exista un apartado de mapa
-* Verificar que el destino existe
-* Verificar que si se muestren las rutas correctamente
-
-5.
-* Comprobar que exista un apartado de información general de la app
-* Comprobar que la información solicitada esté en ese apartado
-
-6.
-* Verificar que si exista un convenio
-* Verificar que sí se hayan reclamado beneficios
-* Verificar plazos de convenio
+---
 
 ## Mapa de historias de usuario
 ![Mapa de historias](https://user-images.githubusercontent.com/66284121/85193241-402bcf80-b28c-11ea-8bb4-aa18775b9c44.jpg)
