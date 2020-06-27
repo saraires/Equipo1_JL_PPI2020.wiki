@@ -401,7 +401,7 @@
 
 ---
 
- <img style="float: right;><div><table><tr><td rowspan="4">![HU-011](https://user-images.githubusercontent.com/66284121/85916419-4256d680-b816-11ea-9707-b695b2e7f80b.png)</td>
+ <img style="float: right;"><div><table><tr><td rowspan="4">![HU-011](https://user-images.githubusercontent.com/66284121/85916419-4256d680-b816-11ea-9707-b695b2e7f80b.png)</td>
         <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
     <tr><td>- Comprobar que el usuario este registrado</td> </tr>
@@ -411,7 +411,7 @@
 
 ---
 
- <img style="float:right><div><table>
+ <img style="float: right;"><div><table>
     <tr><td rowspan="4">![HU-021](https://user-images.githubusercontent.com/66284121/85916726-1be66a80-b819-11ea-90b1-1346325e9cdf.png)</td>
         <td><h3>Criterios de aceptación HU2</h3></td> 
     </tr>
@@ -422,7 +422,7 @@
 
 ---
 
-<img style="float: right><div><table>
+<img style="float: right;"><div><table>
     <tr></tr>
     <tr><td rowspan="4">![HU-031](https://user-images.githubusercontent.com/66284121/85916728-1c7f0100-b819-11ea-9c36-8217b7c742b9.png)</td>
         <td><h3>Criterios de aceptación HU3</h3></td> 
@@ -433,7 +433,7 @@
 
 ---
 
-<img style="float: right><div><table>
+<img style="float: right;"><div><table>
     <tr></tr>
     <tr><td rowspan="4">![HU-041](https://user-images.githubusercontent.com/66284121/85916723-1a1ca700-b819-11ea-9758-2a81a293514b.png)</td>
         <td><h3>Criterios de aceptación HU4</h3></td> 
@@ -445,7 +445,7 @@
 
 ---
 
-<img style="float: right><div><table>
+<img style="float: right;"><div><table>
     <tr></tr>
     <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916724-1ab53d80-b819-11ea-90c0-a76b442ecf96.png)</td>
         <td><h3>Criterios de aceptación HU5</h3></td> 
@@ -456,7 +456,7 @@
  
 ---
 
-<img style="float: right><div><table>
+<img style="float: right;"><div><table>
     <tr></tr>
     <tr><td rowspan="4">![HU-061](https://user-images.githubusercontent.com/66284121/85916725-1be66a80-b819-11ea-97a7-2c6d260f6c14.png)</td>
         <td><h3>Criterios de aceptación HU6</h3></td> 
