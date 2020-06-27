@@ -409,6 +409,18 @@
 
 ## Criterios de aceptación 
 
+<table>
+<td>
+<tr><b> Criterios de aceptación</b></tr>
+<tr> Comprobar que el usuario este registrado</tr>
+<tr> Verificar que si hayan empresas asociadas</tr>
+<tr> Verificar que si hayan premios</tr>
+</td>
+</table>
+
+
+
+
 1.
 * Comprobar que el usuario esté registrado
 * Verificar que si hayan empresas asociadas
