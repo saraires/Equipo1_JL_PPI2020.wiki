@@ -403,20 +403,29 @@
 
 ## Historias de usuario
 
-![HU1](https://user-images.githubusercontent.com/66284121/85901362-50313b00-b7c7-11ea-939b-c6feed0c0131.jpg)
+
+
+### Criterios de aceptación HU1
+![HU1](https://user-images.githubusercontent.com/66284121/85914310-1598c400-b802-11ea-9b91-fa22c2786cce.jpg)
+<aside>Lo que queremos hacer es colocar este texto al lado derecho de la imagen, algo así como se observa en periódicos o revistas.</aside>
+
+
+<table>
+    <tr></tr>
+    <tr><td rowspan="3">![HU1](https://user-images.githubusercontent.com/66284121/85914310-1598c400-b802-11ea-9b91-fa22c2786cce.jpg)</td>
+        <td> Comprobar que el usuario este registrado</td> 
+    </tr>
+    <tr><td> Verificar que si hayan empresas asociadas</td> </tr>
+    <tr><td> Verificar que si hayan premios</td> </tr>
+</table>
 
 ---
 
 ## Criterios de aceptación 
 
-<table>
-<td>
-<tr><b> Criterios de aceptación</b></tr>
-<tr> Comprobar que el usuario este registrado</tr>
-<tr> Verificar que si hayan empresas asociadas</tr>
-<tr> Verificar que si hayan premios</tr>
-</td>
-</table>
+
+
+* Verificar que si hayan premios * Verificar que si hayan premios * Verificar que si hayan premios
 
 
 
