@@ -406,24 +406,22 @@
 
 
 ### Criterios de aceptación HU1
-![HU1](https://user-images.githubusercontent.com/66284121/85914310-1598c400-b802-11ea-9b91-fa22c2786cce.jpg)
-<aside>Lo que queremos hacer es colocar este texto al lado derecho de la imagen, algo así como se observa en periódicos o revistas.</aside>
 
-
-<table>
+<img style="float: right><div><table>
     <tr></tr>
-    <tr><td rowspan="3">![HU1](https://user-images.githubusercontent.com/66284121/85914310-1598c400-b802-11ea-9b91-fa22c2786cce.jpg)</td>
-        <td> Comprobar que el usuario este registrado</td> 
+    <tr><td rowspan="4">![HU-01](https://user-images.githubusercontent.com/66284121/85915059-de2e1580-b809-11ea-89c8-f20f18bbf87b.png)</td>
+        <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
-    <tr><td> Verificar que si hayan empresas asociadas</td> </tr>
-    <tr><td> Verificar que si hayan premios</td> </tr>
-</table>
+    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
+    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
+    <tr><td>- Verificar que si hayan premios</td> </tr>
+ </table></div>
 
 ---
 
 ## Criterios de aceptación 
 
-
+![HU1](https://user-images.githubusercontent.com/66284121/85914310-1598c400-b802-11ea-9b91-fa22c2786cce.jpg)
 
 * Verificar que si hayan premios * Verificar que si hayan premios * Verificar que si hayan premios
 
