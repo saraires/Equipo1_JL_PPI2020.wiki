@@ -452,7 +452,7 @@
     <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916724-1ab53d80-b819-11ea-90c0-a76b442ecf96.png)</td>
         <td><h3>Criterios de aceptación HU5</h3></td> 
     </tr>
-    <tr><td>- Comprobar que exista un apartado de información general de la app</td> </tr>
+    <tr><td>- Comprobar que exista un apartado de informacióngeneral de la app</td> </tr>
     <tr><td>- Comprobar que la información solicitada esté en ese apartado</td> </tr>
  </table></div>
  
@@ -471,24 +471,8 @@
 ---
 
 ## Mapa de historias de usuario
-<img style="float: right;"><div><table>
-    <tr></tr>
-    <tr><td  colspan="7">![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85934071-98259000-b8a3-11ea-9f49-03881a9d8132.png)</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-    </tr>
-<tr>Buscar mapa</tr>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
-<td>Buscar mapa</td>
+![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85934071-98259000-b8a3-11ea-9f49-03881a9d8132.png) 
 
- </table></div>
 
 
 
