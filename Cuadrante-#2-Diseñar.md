@@ -483,6 +483,10 @@
 <td>Buscar mapa</td>
 <td>Buscar mapa</td>
     </tr>
+<tr>Buscar mapa</tr>
+<td>Buscar mapa</td>
+<td>Buscar mapa</td>
+<td>Buscar mapa</td>
 
  </table></div>
 
