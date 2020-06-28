@@ -471,7 +471,7 @@
 ---
 
 ## Mapa de historias de usuario
-![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85934071-98259000-b8a3-11ea-9f49-03881a9d8132.png) 
+![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85959549-bacaae00-b962-11ea-8336-99edad3764df.png)
 
 
 
