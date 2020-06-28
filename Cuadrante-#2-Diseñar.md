@@ -493,7 +493,8 @@
 
 ---
 
-![Mapa de Historias](https://user-images.githubusercontent.com/66284121/85959549-bacaae00-b962-11ea-8336-99edad3764df.png)
+![Mapa de Historias (1)](https://user-images.githubusercontent.com/66284121/85961349-772a7100-b96f-11ea-8075-f432e83c742d.png)
+
 
 
 
