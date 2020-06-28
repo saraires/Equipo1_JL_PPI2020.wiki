@@ -452,8 +452,8 @@
     <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916724-1ab53d80-b819-11ea-90c0-a76b442ecf96.png)</td>
         <td><h3>Criterios de aceptación HU5</h3></td> 
     </tr>
-    <tr><td>- Comprobar que exista un apartado de información general delaapp</td> </tr>
-    <tr><td>- Comprobar que la información solicitada esté en ese apartado</td> </tr>
+    <tr><td>- Comprobar que exista un apartado de información general</td> </tr>
+    <tr><td>- Chequear que los datos solicitados estén en el apartado</td> </tr>
  </table></div>
  
 ---
