@@ -471,28 +471,6 @@
 ---
 
 ## Mapa de historias de usuario
-
-<img style="float: right;"><div><table>
-    <tr><td>![Mapa 1](https://user-images.githubusercontent.com/66284121/85959618-0e3cfc00-b963-11ea-9c3b-26c0773c9748.png)</td>
-        <td>![Mapa 2](https://user-images.githubusercontent.com/66284121/85959616-0da46580-b963-11ea-8e30-13365e8a401e.png)</td>
-        <td>![Mapa 3](https://user-images.githubusercontent.com/66284121/85959614-0d0bcf00-b963-11ea-8051-16ecf60346bd.png)</td>
-        <td>![Mapa 4](https://user-images.githubusercontent.com/66284121/85959612-0bdaa200-b963-11ea-92af-0e2b52b7d090.png)</td>
-    </tr>
- </table></div>
- 
-
-
-
-
-
-
-
-
-
-
-
----
-
 ![Mapa de Historias (1)](https://user-images.githubusercontent.com/66284121/85961349-772a7100-b96f-11ea-8075-f432e83c742d.png)
 
 
