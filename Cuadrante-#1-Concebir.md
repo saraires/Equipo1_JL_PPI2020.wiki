@@ -435,6 +435,54 @@ Es un producto que va dirigido a aquellas personas interesadas en ayudar y promo
 
 ---
 
+# Validación del proyecto con usuarios
+
+<table>
+
+   <tr>
+     <td><b>Nombre</b></td>
+     <td><b>Cargo o profesión</b></td>
+     <td><b>¿Por qué crees que es importante y útil la idea de proyecto?</b></td>
+     <td><b>¿Cuál crees que es el público que lo utilizaría o serviría?</b></td>
+   </tr>
+
+   <tr>
+     <td>Dairo Franco Patiño</td>
+     <td>Ingeniero</td>
+     <td>Estimular el ejercicio, contribuir a no ser parte de la contaminación actual en Medellín, activar la ecomia con los usos de puntos</td>
+     <td>Los ciudadanos que quieren mejorar la calidad del aire</td>
+   </tr>
+
+   <tr>
+     <td>Vanesa Guzmán</td>
+     <td>Ingeniera de sistemas</td>
+     <td>Porque favorece el uso de medios de transporte limpios, mejora la salud física y crea cultura ciudadana</td>
+     <td>Principalmente aquellas personas ubicadas en la zona sur de la ciudad, ya que la geografía es más plana, facilitando los desplazamientos, 
+         además de aquellas personas que vivan cerca de su lugar de trabajo o estudio. Personas jóvenes con la mentalidad de cuidar el planeta.</td>
+   </tr>
+
+   <tr>
+     <td>Kevin Arias Córdoba</td>
+     <td>Analista de BI</td>
+     <td>Me parece útil porque ayudaría a la disminución del sedentarismo, un problema que está afectando mucho a las personas, pues propicia un riesgo 
+         de adquirir enfermedades cardiovasculares, musculares, incluso afectaciones al sueño y la estabilidad mental; por otro lado impacta 
+         positivamente en la ágil movilidad de las personas, dadas las problemáticas del tráfico que actualmente presenta la ciudad.</td>
+     <td>Público en edades entre 18 y 55 años, en cualquier profesión</td>
+   </tr>
+
+   <tr>
+     <td>Claudia Andrea Ramírez Gómez</td>
+     <td>Tecnóloga de sistemas, fundadora, dueña y administradora</td>
+     <td>Porque puede ayudar a crear una ciudad más saludable tanto con el ambiente, como con sus mismos ciudadanos ayudando a que dejen el 
+         sedentarismo.</td>
+     <td>Creo que puede ir más orientado al público juvenil y adulta (no tanto adultos de la tercera edad). Igualmente para las generaciones futuras, 
+         sin importar grupo social.</td>
+   </tr>
+
+</table>
+
+---
+
 ### Bibliografía
 (Última modificación: 23/03/2019. “Emisiones de CO2 aceleraron su crecimiento en 2018”. En: [https://www.dw.com](https://www.dw.com/es/emisiones-de-co2-aceleraron-su-crecimiento-en-2018/a-48064544?fbclid=IwAR0UOsvkxdCs8cnV9_ZdQgbucouIRC9cBm3mYObT8XNsQbC45lfjaWsx8M#:~:text=Las%20emisiones%20globales%20de%20di%C3%B3xido,China%2C%20India%20y%20Estados%20Unidos )/Consultado: 22/05/2020).
 
