@@ -478,6 +478,15 @@ Es un producto que va dirigido a aquellas personas interesadas en ayudar y promo
      <td>Creo que puede ir más orientado al público juvenil y adulta (no tanto adultos de la tercera edad). Igualmente para las generaciones futuras, 
          sin importar grupo social.</td>
    </tr>
+   <tr>
+     <td>Cindy Duque Estrada</td>
+     <td>Ingeniera civil</td>
+     <td>Me parece importante porque incentiva a que las personas puedan hacer uso de otros medios de transporte que mitigan el impacto negativo al 
+         medio ambiente, brindando una solución viable al problema de contaminación que sufre el Valle de Aburrá, y que beneficia económicamente a los 
+         usuarios. Este incentivo permite que poco a poco se cree un hábito y conciencia de esta nueva manera de desplazarse.</td>
+     <td>Sé que lo más factible es que el principal público sea el joven. Entre ellos estudiantes y docentes. Pero este grupo de personas pueden ser 
+         ejemplo para los ciudadanos y marcar un cambio que haga diferencia.</td>
+   </tr>
 
 </table>
 
