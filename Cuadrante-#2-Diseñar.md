@@ -6,7 +6,7 @@
 
 ## Historias de usuario y criterios de aceptación del producto
 
- <img style="float: right;"><div><table><tr><td rowspan="4">![HU-01](https://user-images.githubusercontent.com/66284121/89064745-2e7c2400-d330-11ea-8eb4-8dfc47014583.png))</td>
+ <img style="float: right;"><div><table><tr><td rowspan="4">![HU-01 (2)](https://user-images.githubusercontent.com/66284121/89065067-b2361080-d330-11ea-85e3-c9797f6486a0.png)</td>
         <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
     <tr><td>- Comprobar que el usuario este registrado</td> </tr>
