@@ -1,12 +1,12 @@
 # Primer Informe
 
-## [Enlace a Prototipo de Baja Fidelidad](https://marvelapp.com/prototype/123c2494)
+## [Enlace a Prototipo de Alta Fidelidad](https://marvelapp.com/prototype/123c2494)
 
 ---
 
 ## Historias de usuario y criterios de aceptación del producto
 
- <img style="float: right;"><div><table><tr><td rowspan="4">![HU-011](https://user-images.githubusercontent.com/66284121/85916419-4256d680-b816-11ea-9707-b695b2e7f80b.png)</td>
+ <img style="float: right;"><div><table><tr><td rowspan="4">![HU-011](![HU-01](https://user-images.githubusercontent.com/66284121/89064745-2e7c2400-d330-11ea-8eb4-8dfc47014583.png))</td>
         <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
     <tr><td>- Comprobar que el usuario este registrado</td> </tr>
