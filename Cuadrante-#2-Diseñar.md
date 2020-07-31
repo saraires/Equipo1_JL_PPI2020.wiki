@@ -29,7 +29,7 @@
 
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU3](https://user-images.githubusercontent.com/66284121/89065940-2f15ba00-d332-11ea-8b15-ccaac4dd87fb.png)</td>
+    <tr><td rowspan="4">![Recurso 2](https://user-images.githubusercontent.com/66284121/89066584-56b95200-d333-11ea-80cf-e33f8535fef8.png)</td>
         <td><h3>Criterios de aceptación HU3</h3></td> 
     </tr>
     <tr><td>- Verificar que exista un apartado de kilómetros</td> </tr>
