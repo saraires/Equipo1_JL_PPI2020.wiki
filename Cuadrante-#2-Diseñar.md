@@ -6,7 +6,7 @@
 
 ## Historias de usuario y criterios de aceptación del producto
 
- <img style="float: right;"><div><table><tr><td rowspan="4">![Recurso 4](https://user-images.githubusercontent.com/66284121/89065481-68015f00-d331-11ea-8d54-f90369f03f4f.png)</td>
+ <img style="float: right;"><div><table><tr><td rowspan="4">![HU1](https://user-images.githubusercontent.com/66284121/89065481-68015f00-d331-11ea-8d54-f90369f03f4f.png)</td>
         <td><h3>Criterios de aceptación HU1</h3></td> 
     </tr>
     <tr><td>- Comprobar que el usuario este registrado</td> </tr>
@@ -17,7 +17,7 @@
 ---
 
  <img style="float: right;"><div><table>
-    <tr><td rowspan="4">![HU-021](https://user-images.githubusercontent.com/66284121/85916726-1be66a80-b819-11ea-90b1-1346325e9cdf.png)</td>
+    <tr><td rowspan="4">![HU2](https://user-images.githubusercontent.com/66284121/89065727-d7774e80-d331-11ea-8315-400ee6918e0f.png)</td>
         <td><h3>Criterios de aceptación HU2</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
@@ -29,7 +29,7 @@
 
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-031](https://user-images.githubusercontent.com/66284121/85916728-1c7f0100-b819-11ea-9c36-8217b7c742b9.png)</td>
+    <tr><td rowspan="4">![HU3](https://user-images.githubusercontent.com/66284121/89065940-2f15ba00-d332-11ea-8b15-ccaac4dd87fb.png)</td>
         <td><h3>Criterios de aceptación HU3</h3></td> 
     </tr>
     <tr><td>- Verificar que exista un apartado de kilómetros</td> </tr>
@@ -40,7 +40,7 @@
 
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-041](https://user-images.githubusercontent.com/66284121/85916723-1a1ca700-b819-11ea-9758-2a81a293514b.png)</td>
+    <tr><td rowspan="4">![HU4](https://user-images.githubusercontent.com/66284121/89066126-8025ae00-d332-11ea-83c1-5bb58175e955.png)</td>
         <td><h3>Criterios de aceptación HU4</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de mapa</td> </tr>
@@ -52,7 +52,7 @@
 
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-051](https://user-images.githubusercontent.com/66284121/85916724-1ab53d80-b819-11ea-90c0-a76b442ecf96.png)</td>
+    <tr><td rowspan="4">![HU5](https://user-images.githubusercontent.com/66284121/89066262-c844d080-d332-11ea-8d22-181adf3799ca.png)</td>
         <td><h3>Criterios de aceptación HU5</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de información general</td> </tr>
@@ -63,7 +63,7 @@
 
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU-061](https://user-images.githubusercontent.com/66284121/85916725-1be66a80-b819-11ea-97a7-2c6d260f6c14.png)</td>
+    <tr><td rowspan="4">![HU6](https://user-images.githubusercontent.com/66284121/89066356-f1fdf780-d332-11ea-8595-ed54a4379046.png)</td>
         <td><h3>Criterios de aceptación HU6</h3></td> 
     </tr>
     <tr><td>- Verificar que si exista un convenio</td> </tr>
