@@ -52,7 +52,7 @@
 
 <img style="float: right;"><div><table>
     <tr></tr>
-    <tr><td rowspan="4">![HU5](https://user-images.githubusercontent.com/66284121/89066262-c844d080-d332-11ea-8d22-181adf3799ca.png)</td>
+    <tr><td rowspan="4">![HU5](https://user-images.githubusercontent.com/66284121/89066451-18239780-d333-11ea-9bc4-ab8e49776b13.png)</td>
         <td><h3>Criterios de aceptación HU5</h3></td> 
     </tr>
     <tr><td>- Comprobar que exista un apartado de información general</td> </tr>
