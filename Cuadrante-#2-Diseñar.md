@@ -7,9 +7,7 @@
 ## Historias de usuario y criterios de aceptación del producto
 
  <div><table><tr><td rowspan="5"><h2>Como usuario quiero añadir mis datos a una cuenta para conservar mi progreso si llego a cambiar de dispositivo o a reinstalar la aplicación.</h2></td>
-
         <td><h3>Criterios de aceptación HU1</h3></td></tr>
-
     <tr><td>- Verificar que exista un botón de registro.</td> </tr>
     <tr><td>- Pedir información personal como el nombre, el correo y una contraseña, la fecha de nacimiento y nombre de usuario</td> </tr>
     <tr><td>- Permitir registrarse con el correo o red social y asignarle los datos a esas cuentas.</td> </tr>
