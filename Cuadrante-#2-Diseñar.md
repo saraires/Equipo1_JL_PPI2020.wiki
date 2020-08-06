@@ -6,12 +6,14 @@
 
 ## Historias de usuario y criterios de aceptación del producto
 
- <img style="float: right;"><div><table><tr><td rowspan="4">![HU1](https://user-images.githubusercontent.com/66284121/89065481-68015f00-d331-11ea-8d54-f90369f03f4f.png)</td>
-        <td><h3>Criterios de aceptación HU1</h3></td> 
-    </tr>
-    <tr><td>- Comprobar que el usuario este registrado</td> </tr>
-    <tr><td>- Verificar que si hayan empresas asociadas</td> </tr>
-    <tr><td>- Verificar que si hayan premios</td> </tr>
+ <div><table><tr><td rowspan="5"><h2>Como usuario quiero añadir mis datos a una cuenta para conservar mi progreso si llego a cambiar de dispositivo o a reinstalar la aplicación.</h2></td></tr>
+
+        <td><h3>Criterios de aceptación HU1</h3></td></tr>
+
+    <tr><td>- Verificar que exista un botón de registro.</td> </tr>
+    <tr><td>- Pedir información personal como el nombre, el correo y una contraseña, la fecha de nacimiento y nombre de usuario</td> </tr>
+    <tr><td>- Permitir registrarse con el correo o red social y asignarle los datos a esas cuentas.</td> </tr>
+    <tr><td>- Mostrar aviso con el que se pida que se esté de acuerdo con los términos de uso de BiciPoint.</td></tr>
  </table></div>
 
 ---
