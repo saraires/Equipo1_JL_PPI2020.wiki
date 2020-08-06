@@ -6,7 +6,7 @@
 
 ## Historias de usuario y criterios de aceptación del producto
 
- <div><table><tr><td rowspan="5"><h2>Como usuario quiero añadir mis datos a una cuenta para conservar mi progreso si llego a cambiar de dispositivo o a reinstalar la aplicación.</h2></td></tr>
+ <div><table><tr><td rowspan="5"><h2>Como usuario quiero añadir mis datos a una cuenta para conservar mi progreso si llego a cambiar de dispositivo o a reinstalar la aplicación.</h2></td>
 
         <td><h3>Criterios de aceptación HU1</h3></td></tr>
 
