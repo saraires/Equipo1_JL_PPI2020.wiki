@@ -7,8 +7,8 @@
 ## Historias de usuario y criterios de aceptación del producto
 
 <div >
-    <table><tr><td rowspan="5"><h2>Como usuario quiero añadir mis datos a una cuenta para conservar mi progreso si llego a cambiar de dispositivo o a reinstalar la aplicación.</h2></td>
-        <td><h2>Criterios de aceptación HU1</h2></td></tr>
+    <table><tr><td rowspan="5"><h4>Como usuario quiero añadir mis datos a una cuenta para conservar mi progreso si llego a cambiar de dispositivo o a reinstalar la aplicación.</h4></td>
+        <td><h3>Criterios de aceptación HU1</h3></td></tr>
         <tr><td>- Verificar que exista un botón de registro.</td> </tr>
         <tr><td>- Pedir información personal como el nombre, el correo y una contraseña, la fecha de nacimiento y nombre de usuario</td> </tr>
         <tr><td>- Permitir registrarse con el correo o red social y asignarle los datos a esas cuentas.</td> </tr>
@@ -19,8 +19,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="7"><h2>Como usuario registrado quiero poder contactarme con los desarrolladores para informar acerca de problemas dudas o sugerencias que pueda llegar a presentar.</h2></td>
-        <td><h2>Criterios de aceptación HU2</h2></td></tr>
+    <table><tr><td rowspan="7"><h4>Como usuario registrado quiero poder contactarme con los desarrolladores para informar acerca de problemas dudas o sugerencias que pueda llegar a presentar.</h4></td>
+        <td><h3>Criterios de aceptación HU2</h3></td></tr>
         <tr><td>- Verificar que exista un botón para acceder al apartado de “contáctanos” en la pág. inicial.</td></tr>
         <tr><td>- Pedir el nombre y el correo electrónico.</td></tr>
         <tr><td>- Crear un campo en donde se pueda escribir el mensaje que la persona desea enviar.</td></tr>
@@ -33,8 +33,8 @@
 ---
 
 <div>   
-    <table><tr><td rowspan="6"><h2>Como usuario registrado quiero que haya un botón de Kms recorridos para visualizar la distancia que hecho en esta semana.</h2></td>
-        <td><h2>Criterios de aceptación HU3</h2></td></tr>
+    <table><tr><td rowspan="6"><h4>Como usuario registrado quiero que haya un botón de Kms recorridos para visualizar la distancia que hecho en esta semana.</h4></td>
+        <td><h3>Criterios de aceptación HU3</h3></td></tr>
         <tr><td>- Crear un apartado para los Kms semanales al que se accede desde la pág. inicial.</td> </tr>
         <tr><td>- Se deberá especificar la semana en la que el usuario se encuentra.</td> </tr>
         <tr><td>- El usuario puede navegar desde la semana actual, dos semanas atrás, así teniendo un recuento total de tres semanas.</td> </tr>
@@ -46,8 +46,8 @@
 ---
 
 <div>   
-    <table><tr><td rowspan="6"><h2>Como usuario registrado quiero tener un perfil en donde pueda mirar mis estadísticas básicas y una configuración sencilla de la aplicación.</h2></td>
-        <td><h2>Criterios de aceptación HU4</h2></td></tr>
+    <table><tr><td rowspan="6"><h4>Como usuario registrado quiero tener un perfil en donde pueda mirar mis estadísticas básicas y una configuración sencilla de la aplicación.</h4></td>
+        <td><h3>Criterios de aceptación HU4</h3></td></tr>
         <tr><td>- Verificar que exista un apartado de “perfil” en la barra de navegación principal.</td></tr>
         <tr><td>- El usuario puede cambiar su foto de perfil y de portada.</td></tr>
         <tr><td>- El usuario puede ver el número de Terras y de Kms recorridos que tiene y su actividad en la semana.</td></tr>
@@ -60,8 +60,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="6"><h2>Como Usuario registrado quiero que al entrar a la aplicación, lo primero que vea sea una interfaz agradable para sentirme cómodo con la app.</h2></td>
-        <td><h2>Criterios de aceptación HU5</h2></td></tr>
+    <table><tr><td rowspan="6"><h4>Como Usuario registrado quiero que al entrar a la aplicación, lo primero que vea sea una interfaz agradable para sentirme cómodo con la app.</h4></td>
+        <td><h3>Criterios de aceptación HU5</h3></td></tr>
         <tr><td>- Saludo inicial por el nombre y uso de un lenguaje un poco informal.</td></tr>
         <tr><td>- Mostrar una portada con el logo de BiciPoint.</td></tr>
         <tr><td>- Hacer un resumen de cosas que pueden interesarle al usuario.</td></tr>
@@ -74,8 +74,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="7"><h2>Como usuario registrado quiero poder saber qué premios puedo ganar por los Kms que recorro para plantearme metas o mantenerme motivado.</h2></td>
-        <td><h2>Criterios de aceptación HU6</h2></td></tr>
+    <table><tr><td rowspan="7"><h4>Como usuario registrado quiero poder saber qué premios puedo ganar por los Kms que recorro para plantearme metas o mantenerme motivado.</h4></td>
+        <td><h3>Criterios de aceptación HU6</h3></td></tr>
         <tr><td>- Verificar que exista el botón de “premios” en la barra de navegación principal.</td></tr>
         <tr><td>- A modo de lista se deben visualizar los premios que las empresas ofrecen y su precio en Terras.</td></tr>
         <tr><td>- Al darle al producto o al icono de “carrito”, el producto se agrega al carrito de compras y al historial.</td></tr>
@@ -87,8 +87,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="5"><h2>Como usuario registrado quiero agregar mis compras al carrito para tener mayor control acerca de cuándo usar un producto.</h2></td>
-        <td><h2>Criterios de aceptación HU7</h2></td></tr>
+    <table><tr><td rowspan="5"><h4>Como usuario registrado quiero agregar mis compras al carrito para tener mayor control acerca de cuándo usar un producto.</h4></td>
+        <td><h3>Criterios de aceptación HU7</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al apartado desde los premios con un menú.</td></tr>
         <tr><td>- El usuario puede ver a manera de lista todos los productos que ha comprado y un botón de activar el producto.</td></tr>
         <tr><td>- Cuando se presione la opción de “activar bono” aparecerá un aviso con la confirmación de activación y la vigencia del bono.</td></tr>
@@ -99,8 +99,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="6"><h2>Como usuario registrado quiero acceder al historial de mis compras, para saber que productos llegue a comprar en algún momento y saber de las tierras que he gastado.</h2></td>
-        <td><h2>Criterios de aceptación HU8</h2></td></tr>
+    <table><tr><td rowspan="6"><h4>Como usuario registrado quiero acceder al historial de mis compras, para saber que productos llegue a comprar en algún momento y saber de las tierras que he gastado.</h4></td>
+        <td><h3>Criterios de aceptación HU8</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al apartado desde los premios con un menú.</td></tr>
         <tr><td>- Mostrar a modo de lista los productos que el usuario alguna vez compró.</td></tr>
         <tr><td>- Diferenciar los productos que ya no son válidos de lo que tiene en este momento con iconos (carrito para volver a comprar o boletos para
@@ -113,8 +113,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="4"><h2>Como usuario registrado quiero ver el top diez semana a semana de todos los que usan la app de BiciPoint para mantenerme motivado e ir subiendo en el ranking.</h2></td>
-        <td><h2>Criterios de aceptación HU9</h2></td></tr>
+    <table><tr><td rowspan="4"><h4>Como usuario registrado quiero ver el top diez semana a semana de todos los que usan la app de BiciPoint para mantenerme motivado e ir subiendo en el ranking.</h4></td>
+        <td><h3>Criterios de aceptación HU9</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al ranking desde el menú de navegación principal.</td></tr>
         <tr><td>- El usuario podrá ver de primera mano, su posición en el ranking, los Kms que ha recorrido esa semana y las tierras que tiene hasta el momento.</td></tr>
         <tr><td>- El usuario podrá ver un top 10 de las personas que más Kms recorrieron esa semana.</td></tr>
@@ -124,8 +124,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="8"><h2>Como usuario registrado quiero acceder al apartado de mapa para ubicarse en la ciudad y conocer una ruta para ir a determinado lugar.</h2></td>
-        <td><h2>Criterios de aceptación HU10</h2></td></tr>
+    <table><tr><td rowspan="8"><h4>Como usuario registrado quiero acceder al apartado de mapa para ubicarse en la ciudad y conocer una ruta para ir a determinado lugar.</h4></td>
+        <td><h3>Criterios de aceptación HU10</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al mapa desde el menú de navegación principal.</td></tr>
         <tr><td>- De primera mano, el usuario podrá ver las estaciones de EnCicla en el mapa y un puntero señalando su posición.</td></tr>
         <tr><td>- El usuario puede buscar una lugar desde la barra de búsqueda.</td></tr>
@@ -139,8 +139,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="8"><h2>Como usuario registrado quiero acceder a una configuración avanzada para personalizar diferentes funciones del aplicativo.</h2></td>
-        <td><h2>Criterios de aceptación HU11</h2></td></tr>
+    <table><tr><td rowspan="8"><h4>Como usuario registrado quiero acceder a una configuración avanzada para personalizar diferentes funciones del aplicativo.</h4></td>
+        <td><h3>Criterios de aceptación HU11</h2></td></tr>
         <tr><td>- Verificar que se pueda acceder a la configuración avanzada desde el apartado de perfil.</td></tr>
         <tr><td>- El usuario podrá editar su nombre de usuario y su contraseña.</td></tr>
         <tr><td>- El usuario podrá usar el “modo oscuro” de la aplicación.</td></tr>
@@ -154,8 +154,8 @@
 ---
 
 <div>
-    <table><tr><td rowspan="5"><h2>Como usuario registrado quiero acceder a un apartado de configuración de notificaciones para personalizar los recordatorios que recibo.</h2></td>
-        <td><h2>Criterios de aceptación HU12</h2></td></tr>
+    <table><tr><td rowspan="5"><h4>Como usuario registrado quiero acceder a un apartado de configuración de notificaciones para personalizar los recordatorios que recibo.</h4></td>
+        <td><h3>Criterios de aceptación HU12</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder a “notificaciones” desde el apartado de perfil.</td></tr>
         <tr><td>- El usuario podrá elegir la frecuencia de las notificaciones, los temas de las mismas o desactivarlas.</td></tr>
         <tr><td>- Si el usuario elige desactivar las notificaciones, se le mostrará un aviso de confirmación acerca del tema.</td></tr>
@@ -164,7 +164,6 @@
 </div>
 
 ---
-
 ## Mapa de historias de usuario
 ![Mapa de Historias (1)](https://user-images.githubusercontent.com/66284121/85961349-772a7100-b96f-11ea-8075-f432e83c742d.png)
 
