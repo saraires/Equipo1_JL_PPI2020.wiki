@@ -179,6 +179,32 @@
 </div>
 
 ---
-## Mapa de historias de usuario
+## Mapas de historias de usuario
+
+![Historias 1 y 2](https://user-images.githubusercontent.com/66284121/89675486-a063e880-d8af-11ea-98da-e11c28f536e6.jpg)
+---
+---
+![Historia 3](https://user-images.githubusercontent.com/66284121/89675492-a1951580-d8af-11ea-9ea3-97d780b0780a.jpg)
+---
+---
+![Historia 4](https://user-images.githubusercontent.com/66284121/89675480-9e9a2500-d8af-11ea-8f64-0a442620e7da.jpg)
+---
+---
+![Historia 5](https://user-images.githubusercontent.com/66284121/89675489-a0fc7f00-d8af-11ea-8599-520dd2e62aec.jpg)
+---
+---
+![Historias 6,7,8,9](https://user-images.githubusercontent.com/66284121/89675488-a0fc7f00-d8af-11ea-9267-c505f7db47a1.jpg)
+---
+---
+![Historias 10 y 11](https://user-images.githubusercontent.com/66284121/89675481-9f32bb80-d8af-11ea-8c94-2cd7894c6f0e.jpg)
+---
+---
+![Historia 12](https://user-images.githubusercontent.com/66284121/89675484-9fcb5200-d8af-11ea-9fd4-48582f70a557.jpg)
+---
+---
+![Historia 13](https://user-images.githubusercontent.com/66284121/89675485-a063e880-d8af-11ea-9e94-36b15b04f9ea.jpg)
+---
+---
+
 ![Mapa de Historias (1)](https://user-images.githubusercontent.com/66284121/85961349-772a7100-b96f-11ea-8075-f432e83c742d.png)
 
