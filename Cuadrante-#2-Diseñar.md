@@ -113,8 +113,22 @@
 ---
 
 <div>
-    <table><tr><td rowspan="4"><h4>Como usuario registrado quiero ver el top diez semana a semana de todos los que usan la app de BiciPoint para mantenerme motivado e ir subiendo en el ranking.</h4></td>
+    <table><tr><td rowspan="4"><h4>Como usuario registrado quiero tener conocimiento de las empresas afiliadas con BiciPoint para saber que tipo de convenio tiene y por tanto los bonos que ofrece.</h4></td>
         <td><h3>Criterios de aceptación HU9</h3></td></tr>
+        <tr><td>- Verificar que se pueda acceder al apartado de “empresas” con un menú</td></tr>
+        <tr><td>- Mostrar las empresas que tienen convenio.</td></tr>
+        <tr><td>- Si el usuario da clic en una empresa, mostrar información básica como el tipo convenio, horarios de atención o los beneficios que 
+                  oferta.</td></tr>
+        <tr><td>- Tener un botón de “más información”.</td></tr>
+        <tr><td>- Si el usuario da clic en “Más información” será redirigido fuera de la app a la página oficial de la empresa.</td></tr>
+    </table>
+</div>
+
+---
+
+<div>
+    <table><tr><td rowspan="4"><h4>Como usuario registrado quiero ver el top diez semana a semana de todos los que usan la app de BiciPoint para mantenerme motivado e ir subiendo en el ranking.</h4></td>
+        <td><h3>Criterios de aceptación HU10</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al ranking desde el menú de navegación principal.</td></tr>
         <tr><td>- El usuario podrá ver de primera mano, su posición en el ranking, los Kms que ha recorrido esa semana y las tierras que tiene hasta el momento.</td></tr>
         <tr><td>- El usuario podrá ver un top 10 de las personas que más Kms recorrieron esa semana.</td></tr>
@@ -125,7 +139,7 @@
 
 <div>
     <table><tr><td rowspan="8"><h4>Como usuario registrado quiero acceder al apartado de mapa para ubicarse en la ciudad y conocer una ruta para ir a determinado lugar.</h4></td>
-        <td><h3>Criterios de aceptación HU10</h3></td></tr>
+        <td><h3>Criterios de aceptación HU11</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al mapa desde el menú de navegación principal.</td></tr>
         <tr><td>- De primera mano, el usuario podrá ver las estaciones de EnCicla en el mapa y un puntero señalando su posición.</td></tr>
         <tr><td>- El usuario puede buscar una lugar desde la barra de búsqueda.</td></tr>
@@ -140,7 +154,7 @@
 
 <div>
     <table><tr><td rowspan="8"><h4>Como usuario registrado quiero acceder a una configuración avanzada para personalizar diferentes funciones del aplicativo.</h4></td>
-        <td><h3>Criterios de aceptación HU11</h2></td></tr>
+        <td><h3>Criterios de aceptación HU12</h2></td></tr>
         <tr><td>- Verificar que se pueda acceder a la configuración avanzada desde el apartado de perfil.</td></tr>
         <tr><td>- El usuario podrá editar su nombre de usuario y su contraseña.</td></tr>
         <tr><td>- El usuario podrá usar el “modo oscuro” de la aplicación.</td></tr>
@@ -155,7 +169,7 @@
 
 <div>
     <table><tr><td rowspan="5"><h4>Como usuario registrado quiero acceder a un apartado de configuración de notificaciones para personalizar los recordatorios que recibo.</h4></td>
-        <td><h3>Criterios de aceptación HU12</h3></td></tr>
+        <td><h3>Criterios de aceptación HU13</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder a “notificaciones” desde el apartado de perfil.</td></tr>
         <tr><td>- El usuario podrá elegir la frecuencia de las notificaciones, los temas de las mismas o desactivarlas.</td></tr>
         <tr><td>- Si el usuario elige desactivar las notificaciones, se le mostrará un aviso de confirmación acerca del tema.</td></tr>
