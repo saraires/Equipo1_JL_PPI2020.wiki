@@ -19,7 +19,7 @@
 ---
 
 <div>
-    <table><tr><td rowspan="7"><h4>Como usuario registrado quiero poder contactarme con los desarrolladores para informar acerca de problemas dudas o sugerencias que pueda llegar a presentar.</h4></td>
+    <table><tr><td rowspan="8"><h4>Como usuario registrado quiero poder contactarme con los desarrolladores para informar acerca de problemas dudas o sugerencias que pueda llegar a presentar.</h4></td>
         <td><h3>Criterios de aceptación HU2</h3></td></tr>
         <tr><td>- Verificar que exista un botón para acceder al apartado de “contáctanos” en la pág. inicial.</td></tr>
         <tr><td>- Pedir el nombre y el correo electrónico.</td></tr>
