@@ -113,7 +113,7 @@
 ---
 
 <div>
-    <table><tr><td rowspan="4"><h4>Como usuario registrado quiero tener conocimiento de las empresas afiliadas con BiciPoint para saber que tipo de convenio tiene y por tanto los bonos que ofrece.</h4></td>
+    <table><tr><td rowspan="6"><h4>Como usuario registrado quiero tener conocimiento de las empresas afiliadas con BiciPoint para saber que tipo de convenio tiene y por tanto los bonos que ofrece.</h4></td>
         <td><h3>Criterios de aceptación HU9</h3></td></tr>
         <tr><td>- Verificar que se pueda acceder al apartado de “empresas” con un menú</td></tr>
         <tr><td>- Mostrar las empresas que tienen convenio.</td></tr>
