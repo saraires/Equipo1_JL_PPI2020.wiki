@@ -24,6 +24,7 @@
         <tr><td>- Verificar que exista un botón para acceder al apartado de “contáctanos” en la pág. inicial.</td></tr>
         <tr><td>- Pedir el nombre y el correo electrónico.</td></tr>
         <tr><td>- Crear un campo en donde se pueda escribir el mensaje que la persona desea enviar.</td></tr>
+        <tr><td>- Crear un apartado para anexar imágenes como evidencia.</td></tr>
         <tr><td>- Mostrar activar un “switch” que muestre que está de acuerdo con las políticas de privacidad y los términos de uso.</td></tr>
         <tr><td>- El botón “enviar” deberá llevar la información rellenada por el usuario a el correo de uso normal de BiciPoint.</td></tr>
         <tr><td>- Mostrar aviso de confirmación de envío del mensaje.</td></tr>
