@@ -182,3 +182,15 @@
 ## Mapas de historias de usuario
 ![Mapa de historias de usuario](https://user-images.githubusercontent.com/66284121/89682941-305c5f00-d8bd-11ea-9239-1dcd32bf8ebb.jpg)
 [Ver mapa a detalle](https://miro.com/app/board/o9J_knkV4-U=/)
+
+## Cuadro de objetos aplicando metodologia OOUX
+![My First Board](https://user-images.githubusercontent.com/66284121/90200758-7ffbc880-dd9e-11ea-8d7f-8077d4839b8c.jpg)
+
+
+## Flujo de tareas por funcionalidades
+
+![Flujo de tareas (1)](https://user-images.githubusercontent.com/66284121/90200811-bb969280-dd9e-11ea-9761-f69afc280712.jpg)
+![Flujo de tareas (2)](https://user-images.githubusercontent.com/66284121/90200816-bc2f2900-dd9e-11ea-9df4-65f238a3fad3.jpg)
+![Flujo de tareas (3)](https://user-images.githubusercontent.com/66284121/90200817-bcc7bf80-dd9e-11ea-8869-a77da242982a.jpg)
+![Flujo de tareas (4)](https://user-images.githubusercontent.com/66284121/90200818-bcc7bf80-dd9e-11ea-911e-3a48bf08c8c9.jpg)
+![Flujo de tareas (5)](https://user-images.githubusercontent.com/66284121/90200808-bafdfc00-dd9e-11ea-8e2c-a892a5ab9c51.jpg)
