@@ -186,6 +186,7 @@
 ## Cuadro de objetos aplicando metodologia OOUX
 ![My First Board](https://user-images.githubusercontent.com/66284121/90200758-7ffbc880-dd9e-11ea-8d7f-8077d4839b8c.jpg)
 
+---
 
 ## Flujo de tareas por funcionalidades
 
