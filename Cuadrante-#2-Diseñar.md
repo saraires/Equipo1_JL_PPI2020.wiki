@@ -204,6 +204,7 @@
 
    <tr>
      <td><b>¿Cómo te llamas?</b></td>
+     <td><b>¿Cúal es tu cargo?</b></td>
      <td><b>¿Es clara la forma como el prototipo soluciona el problema? ¿Cómo?</b></td>
      <td><b>¿Qué sugerencias tienes para nuestro proyecto? ¿Es fácil de usar?</b></td>
    </tr>
