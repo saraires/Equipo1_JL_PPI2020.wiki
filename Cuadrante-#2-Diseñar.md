@@ -195,3 +195,47 @@
 ![Flujo de tareas (3)](https://user-images.githubusercontent.com/66284121/90200817-bcc7bf80-dd9e-11ea-8869-a77da242982a.jpg)
 ![Flujo de tareas (4)](https://user-images.githubusercontent.com/66284121/90200818-bcc7bf80-dd9e-11ea-911e-3a48bf08c8c9.jpg)
 ![Flujo de tareas (5)](https://user-images.githubusercontent.com/66284121/90200808-bafdfc00-dd9e-11ea-8e2c-a892a5ab9c51.jpg)
+
+---
+
+# Validación del proyecto con usuarios
+
+<table>
+
+   <tr>
+     <td><b>¿Cómo te llamas?</b></td>
+     <td><b>¿Es clara la forma como el prototipo soluciona el problema? ¿Cómo?</b></td>
+     <td><b>¿Qué sugerencias tienes para nuestro proyecto? ¿Es fácil de usar?</b></td>
+   </tr>
+
+   <tr>
+     <td>Dairo Franco Patiño</td>
+     <td>Ingeniero</td>
+     <td>Estimular el ejercicio, contribuir a no ser parte de la contaminación actual en Medellín, activar la economía con los usos de puntos</td>
+   </tr>
+
+   <tr>
+     <td>Vanesa Guzmán</td>
+     <td>Si, haciendo uso de gamificación, se premia y reconoce a aquellos que hacen mayor uso de los medios de transporte limpio. Un gran paso para alcanzar el objetivo de una sociedad más consciente acerca de las problemáticas que hoy giran alrededor del medio ambiente y la salud. </td>
+     <td>Realmente me encantó la aplicación, la forma de manejarla es muy intuitiva,   agradable y la información es bastante clara. Lo que si sería bueno hacer zoom es en la forma en la que se va a capturar la información, lo ideal sería que la aplicación por si misma se entere cuando estamos haciendo uso de algún transporte limpio, pero sugiero que en una etapa inicial sea ingresada de forma manual, mientras paralelamente se lleva a cabo la construcción de un marco teórico que de más luz acerca de las apps que usan del GPS para recopilar y procesar datos, y de esta forma encontrar la manera más eficiente de usar por parte de los usuarios</td>
+   </tr>
+
+   <tr>
+     <td>Kevin Arias Córdoba</td>
+     <td>Si, la propuesta de incentivos es bastante interesante, dado que las terras son canjeables en productos o servicios muy utilizados en la ciudad. Motivar a las personas a movilizarse en transportes alternativos, impacta directamente en la disminución de contaminación del aire y disminuye en gran medida los tiempos de desplazamiento. El tema de mostrar un ranking, siendo nosotros tan competitivos le pone "picante" y genera una motivación adicional y finalmente los beneficios a la salud física y mental son innegables. </td>
+     <td>Como sugerencia, cambiar la redacción en el mensaje de confirmación de uso de Terras, adicionando la palabra saldo en la frase "sus puntos totales serán de x pesos", para que quede de esta manera "su saldo de puntos totales será de x pesos". La palabra saldo da mayor comprensión de una resta. La aplicación es fácil de usar.</td>
+   </tr>
+
+   <tr>
+     <td>Claudia Andrea Ramírez Gómez</td>
+     <td>Si , es muy clara</td>
+     <td>Hasta el momento es muy intuitiva, clara y responsable.</td>
+   </tr>
+
+   <tr>
+     <td>Cindy Duque Estrada</td>
+     <td>Claro que sí. Es evidente que en la ciudad de Medellín hay un severo problema de contaminación, que repercute en la calidad de vida de sus ciudadanos, por lo cual, considero que está es una manera de incentivar a las personas a hacer uso de otras alternativas de medios de transporte que son amigables con el medio ambiente y que a su vez impacta positivamente en la salud de los usuarios. Además, permite que poco a poco se forje un nuevo hábito que trascienda a un cambio de cultura más consciente con el entorno, cómo ya existe en otros países.</td>
+     <td>Creo que es muy fácil de usar. Lo importante es que las personas conozcan de la aplicación mediante las redes sociales, que en este momento son la fuente principal de información.</td>
+   </tr>
+
+</table>
