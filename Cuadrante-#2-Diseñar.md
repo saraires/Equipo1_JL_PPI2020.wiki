@@ -198,7 +198,7 @@
 
 ---
 
-# Validación del proyecto con usuarios
+## Validación del proyecto con usuarios
 
 <table>
 
