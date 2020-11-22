@@ -19,14 +19,14 @@ Cabe aclarar que los vehículos que contribuyen en gran manera a este problema, 
                 <td><b>Entidades</b></td>
             </tr>
             <tr>
-                <td>Ciudadanos entre las edades de 14 a 35 años</td>
+                <td>Ciudadanos entre las edades de 14 a 25 años</td>
                 <td>Aplicaciones como: Area Metropolitana 24/7, BiciUsuarios Bogotá, Biko, Ruta Primavera</td>
                 <td>I.E Javiera Londoño</td>
             </tr>
             <tr>
-                <td>Estudiantes universitarios y bachilleres, trabajadores formales e informales</td>
+                <td>Estudiantes universitarios y bachilleres en los grados de 9°, 10° y 11°</td>
                 <td></td>
-                <td>Sistemas de transporte masivo: Metro de Medellín, Encicla</td>
+                <td> Secretaria de Educación, Secretaria de Movilidad, Padres de Familia, Sistemas de Transporte Masivo (SITVA)</td>
             </tr>
         </tr>
     </table>
