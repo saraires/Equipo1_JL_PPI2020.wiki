@@ -3,11 +3,11 @@
 
 ---
 ## **Proyecto BiciPoint**
-### **Autores:**
-* _Valentina Duque Estrada_
-* _Alejandro López Gaviria_
-* _Isabella Londoño Ramírez_
-* _Sarai Restrepo Rodriguez_
+### **Autores y Roles que desempeñan en el proyecto:**
+* Valentina Duque Estrada _(Gestión de proyecto)_
+* Alejandro López Gaviria _(Programador)_
+* Isabella Londoño Ramírez _(Diseñador)_
+* Sarai Restrepo Rodríguez _(Líder)_
 ### Grado:
 + _11-3_
 ### Media técnica de Desarrollo de Software
