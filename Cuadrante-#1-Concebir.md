@@ -17,14 +17,14 @@ La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un
                 <td><b>Entidades</b></td>
             </tr>
             <tr>
-                <td>Ciudadanos (usuarios)</td>
-                <td>Biko (competencia)</td>
+                <td>Ciudadanos entre las edades de 14 a 35 años</td>
+                <td>Aplicaciones como: Area Metropolitana 24/7, BiciUsuarios Bogotá, Biko, Ruta Primavera</td>
                 <td>I.E Javiera Londoño</td>
             </tr>
             <tr>
+                <td>Estudiantes universitarios y bachilleres, trabajadores formales e informales</td>
                 <td></td>
-                <td>Hackers</td>
-                <td>Sistemas de transporte masivo</td>
+                <td>Sistemas de transporte masivo: Metro de Medellín, Encicla</td>
             </tr>
         </tr>
     </table>
