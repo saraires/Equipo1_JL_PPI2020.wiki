@@ -1,9 +1,11 @@
 # Proyecto BiciPoint
 ## Diagrama de espina de pescado
-![Altas emisiones de co2 diagrama](https://user-images.githubusercontent.com/66284121/85140825-72491d00-b20b-11ea-8ea9-178bf3b953e5.jpg)
+![Altas emisiones de co2](https://user-images.githubusercontent.com/66284121/99893422-179a6e00-2c4e-11eb-84d0-b1755ef18089.png)
 
 # Declaración de la situación problema
 La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un 1,7% causando así muchos cambios climáticos y contaminación. Los campos que más se prestan para producción acelerada de este son el de las industrias y medios de transporte. Sin haber muchos métodos eficientes para concientizar a la gente sobre este tema, algunas personas se ven en la necesidad de encontrar nuevas maneras de crear estrategias que las personas puedan seguir para ser más amigables con el medio ambiente y reducir los riesgos de contraer enfermedades respiratorias.
+
+Cabe aclarar que los vehículos que contribuyen en gran manera a este problema, son los automotores de carga con los cuales se hace el transporte generalmente de alimentos o ganadería y esto hace que en el problema también se involucren entidades gubernamentales que puedan ofrecer alternativas de traslado para los comerciantes. Por otra parte, otro asunto concerniente al Estado es el asunto de la seguridad en la ciudad de Medellín que hace a más de una persona replantearse salir en bicicleta especialmente en las horas de la noche o también el hecho de que muchos no encuentran ciclo rutas cercanas de su espacio de vivienda para utilizar y esto vuelve el uso de la bicicleta un asunto de riesgo.
 
 > (N.N, “Emisiones de CO2 aceleraron su crecimiento en 2018 ”26/03/2019)
 
