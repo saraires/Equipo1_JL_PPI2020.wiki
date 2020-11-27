@@ -3,11 +3,11 @@
 ![Altas emisiones de co2](https://user-images.githubusercontent.com/66284121/99893422-179a6e00-2c4e-11eb-84d0-b1755ef18089.png)
 
 # Declaración de la situación problema
-La acumulación de CO2 en la atmósfera se ha acelerado en los últimos años un 1,7% causando así muchos cambios climáticos y contaminación. Los campos que más se prestan para producción acelerada de este son el de las industrias y medios de transporte. Sin haber muchos métodos eficientes para concientizar a la gente sobre este tema, algunas personas se ven en la necesidad de encontrar nuevas maneras de crear estrategias que las personas puedan seguir para ser más amigables con el medio ambiente y reducir los riesgos de contraer enfermedades respiratorias.
+Según Deutsche Welle (DW) la acumulación de CO₂ se ha acelerado un 1.7% en los últimos años, aportando así al deterioro de la calidad del aire del mundo. Los sectores que más contaminan son las fuentes móviles y la industria, con un 82% y 18% de las emisiones respectivamente.
 
-Cabe aclarar que los vehículos que contribuyen en gran manera a este problema, son los automotores de carga con los cuales se hace el transporte generalmente de alimentos o ganadería y esto hace que en el problema también se involucren entidades gubernamentales que puedan ofrecer alternativas de traslado para los comerciantes. Por otra parte, otro asunto concerniente al Estado es el asunto de la seguridad en la ciudad de Medellín que hace a más de una persona replantearse salir en bicicleta especialmente en las horas de la noche o también el hecho de que muchos no encuentran ciclo rutas cercanas de su espacio de vivienda para utilizar y esto vuelve el uso de la bicicleta un asunto de riesgo.
+Con respecto a las fuentes móviles, entre las cuales se incluyen los vehículos de carga (los que más contaminan) y los que transportan personas. Se vio la necesidad de buscar nuevas formas de movilización que contribuyan al uso de alternativas limpias de estos últimos, de tal manera que desplazarse por la ciudad sea un asunto amigable con el medio ambiente que asista a la  reducción de la cantidad de emisiones y a la par beneficie a los usuarios en cuanto a salud, ya que evita el riesgo de contraer enfermedades respiratorias, el sedentarismo y tener una vida más activa.
 
-> (N.N, “Emisiones de CO2 aceleraron su crecimiento en 2018 ”26/03/2019)
+> (Deutsche Welle (DW), “Emisiones de CO2 aceleraron su crecimiento en 2018 ”26/03/2019)
 
 # Identificación de los interesados
 <table>
